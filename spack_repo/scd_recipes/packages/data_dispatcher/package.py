@@ -13,7 +13,7 @@ class DataDispatcher(PythonPackage):
     """Data Dispatcher for processing large filesets"""
 
     homepage = "https://github.com/fermitools/data_dispatcher"
-    git = "https://github.com/ivmfnal/data_dispatcher.git"
+    git = "https://github.com/fermitools/data_dispatcher.git"
     pypi = "datadispatcher_client/datadispatcher_client-2.0.1.tar.gz"
     # for older releases (< 2.0)
     # pypi = "datadispatcher/datadispatcher-1.15.2.tar.gz"
